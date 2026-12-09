@@ -1,0 +1,5 @@
+# 制作見本（デモサイト）です。
+# 検索エンジンへの登録は各ページの <meta name="robots" content="noindex"> と
+# _headers の X-Robots-Tag で防止しています（クロールを拒否すると noindex が読まれないため、ここでは Disallow していません）。
+User-agent: *
+Allow: /

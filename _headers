@@ -1,0 +1,11 @@
+# Cloudflare Pages headers
+# 制作見本（デモサイト）のため、全ページに noindex を付与しています。本番公開時は X-Robots-Tag の行を削除してください。
+/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/assets/*
+  Cache-Control: public, max-age=604800
