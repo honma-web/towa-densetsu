@@ -196,7 +196,7 @@
       // ▼ 本番接続時は form の data-enabled="true" に変更し、/api/contact（functions/api/contact.js）を有効化してください。
       if (form.dataset.enabled !== 'true') {
         status.classList.add('is-notice');
-        status.textContent = '本サイトは制作見本のため、送信機能は無効になっています。入力内容は送信・保存されていません。';
+        status.textContent = '現在、送信機能は無効になっています。入力内容は送信・保存されていません。';
         return;
       }
 

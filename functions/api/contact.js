@@ -33,7 +33,7 @@ const reply = (request, ok, message, status) =>
 
 export async function onRequestPost({ request, env }) {
   if (env.CONTACT_ENABLED !== 'true') {
-    return reply(request, false, '本サイトは制作見本のため、送信機能は無効になっています。入力内容は送信・保存されていません。', 503);
+    return reply(request, false, '現在、送信機能は無効になっています。入力内容は送信・保存されていません。', 503);
   }
 
   let form;
